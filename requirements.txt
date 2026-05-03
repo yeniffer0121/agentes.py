@@ -1,0 +1,15 @@
+# ── Multi-Agent System — Python 3.11+ ────────────────────────────────────
+
+# AutoGen (orquestación GroupChat)
+pyautogen>=0.2.25
+
+# LLM clients
+openai>=1.25.0
+
+# Web scraping e investigación
+requests>=2.31.0
+beautifulsoup4>=4.12.3
+lxml>=5.2.0
+
+# Utilidades
+python-dotenv>=1.0.1
